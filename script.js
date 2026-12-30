@@ -94,7 +94,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     if (inputIdentificacion) {
         inputIdentificacion.addEventListener('input', (e) => {
-            e.target.value = e.target.value.replace(/\s+/g, '');
+            e.target.value = e.target.value.replace(/\D/g, '');
             if (errorPaso1) errorPaso1.style.display = 'none';
         });
         if (formPaso1 && !formPaso1.classList.contains('hidden')) inputIdentificacion.focus();
